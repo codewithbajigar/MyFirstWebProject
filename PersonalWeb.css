@@ -1,0 +1,68 @@
+
+        *{
+            margin-top: 0%;
+            padding-top: 0%;
+            background: #dbcbcbf4;
+            padding-left:10px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .header{
+            position:fixed;
+            padding: 5px;
+            height: 100px;
+            width: 100%;
+            background-color: #e7dddd30;
+        }
+        main{
+            margin-top: 100px;
+            
+            
+        }
+        a:hover{
+            color: red;
+            background: #000;
+            border-radius: 5px;
+            text-align: center;
+            padding: 5px;
+            text-underline-position: auto;
+            gap: 10px;
+        }
+        img{
+            border-radius: 20px;
+            height:"50px";
+            width:"100px";
+        }
+        h2,h3{
+            color: rgb(6, 11, 153);
+        }
+        h1{
+            color:red;
+        }
+        fieldset{
+            color:rgba(11, 9, 9, 0.802); 
+            width:500px;
+            font:italic;
+
+        }
+        button{
+            position: relative;
+            height: auto;
+            background-color: blue;
+            width: 100px;
+            height: 30px;
+            color: aquamarine;
+            border-radius: 10px;
+            left: 80px;
+            font-size:large;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            cursor: pointer;
+        }
+        input[type="text"],
+        input[type="email"] {
+                width: 200px;
+                height: 30px;
+                border:3px #100505f2;
+        }
+        
+        
+   
